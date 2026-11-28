@@ -41,7 +41,7 @@
 	"devDependencies": {
 		"@astrojs/ts-content-mapper": "0.2.0",
 		"@unplugin-pwa/core": "0.0.8",
-		"knip": "6.48.0",
+		"knip": "6.49.0",
 		"oxfmt": "0.80.0",
 		"oxlint": "1.95.0",
 		"oxlint-tsgolint": "7.0.2009",
