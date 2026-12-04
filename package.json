@@ -46,7 +46,7 @@
 		"oxlint": "1.96.0",
 		"oxlint-tsgolint": "7.0.2009",
 		"rolldown": "1.4.0",
-		"wrangler": "4.170.0"
+		"wrangler": "4.171.0"
 	},
 	"devEngines": {
 		"runtime": {
