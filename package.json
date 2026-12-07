@@ -16,7 +16,7 @@
 	},
 	"dependencies": {
 		"@astrojs/react": "7.1.9",
-		"@fontsource/fira-mono": "5.3.0",
+		"@fontsource/fira-mono": "5.3.1",
 		"@radix-ui/themes": "3.3.0",
 		"@serwist/vite": "9.6.0",
 		"@tailwindcss/vite": "4.3.5",
