@@ -43,7 +43,7 @@
 		"@unplugin-pwa/core": "0.0.13",
 		"knip": "6.52.0",
 		"oxfmt": "0.82.0",
-		"oxlint": "1.96.0",
+		"oxlint": "1.97.0",
 		"oxlint-tsgolint": "7.0.2009",
 		"rolldown": "1.4.0",
 		"wrangler": "4.171.1"
