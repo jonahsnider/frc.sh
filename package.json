@@ -16,7 +16,7 @@
 		"knip": "knip"
 	},
 	"dependencies": {
-		"@astrojs/react": "7.1.9",
+		"@astrojs/react": "7.1.10",
 		"@fontsource/fira-mono": "5.3.1",
 		"@radix-ui/themes": "3.3.0",
 		"@serwist/vite": "9.6.0",
@@ -27,7 +27,7 @@
 		"@vite-pwa/assets-generator": "2.0.0",
 		"@vite-pwa/astro": "2.0.5",
 		"@vite-pwa/workbox-window": "8.0.15",
-		"astro": "7.4.14",
+		"astro": "7.5.0",
 		"clsx": "2.1.1",
 		"mutative": "2.0.2",
 		"next-themes": "0.4.6",
@@ -40,7 +40,7 @@
 		"use-mutative": "2.0.0"
 	},
 	"devDependencies": {
-		"@astrojs/ts-content-mapper": "0.2.0",
+		"@astrojs/ts-content-mapper": "0.2.1",
 		"@unplugin-pwa/core": "0.0.13",
 		"cf": "1.0.0",
 		"knip": "6.52.0",
