@@ -37,7 +37,7 @@
 		"serwist": "9.6.0",
 		"tailwindcss": "4.3.5",
 		"typescript": "7.1.0-dev.20261202.1",
-		"use-mutative": "2.0.0"
+		"use-mutative": "2.0.1"
 	},
 	"devDependencies": {
 		"@astrojs/ts-content-mapper": "0.2.1",
