@@ -36,7 +36,7 @@ export function Tile({ name, url, category, className }: Props) {
 			)}
 		>
 			<Text asChild={true} size='6' align='center'>
-				<a href={url} className='flex items-center justify-center py-rx-6'>
+				<a href={url} className='flex items-center justify-center py-rx-6 sm:mb-rx-3 sm:py-rx-4'>
 					{name}
 				</a>
 			</Text>

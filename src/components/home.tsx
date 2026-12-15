@@ -150,17 +150,25 @@ export default function Home() {
 									]}
 								/>
 
-								<TileGroup
-									category={CategoryId.Advantagekit}
-									title='AdvantageKit'
-									tiles={[
-										{
-											name: 'Docs',
-											url: 'https://docs.advantagekit.org/',
-											toggle: ToggleId.Java,
-										},
-									]}
-								/>
+								<div className='contents sm:row-span-4 sm:grid sm:grid-cols-subgrid sm:grid-rows-subgrid sm:gap-rx-4 sm:[&:has(>_:only-child)]:row-span-2'>
+									<TileGroup
+										category={CategoryId.Doglog}
+										title='DogLog Studio'
+										tiles={[{ name: 'Open Studio', url: 'https://doglog.studio/' }]}
+									/>
+
+									<TileGroup
+										category={CategoryId.Advantagekit}
+										title='AdvantageKit'
+										tiles={[
+											{
+												name: 'Docs',
+												url: 'https://docs.advantagekit.org/',
+												toggle: ToggleId.Java,
+											},
+										]}
+									/>
+								</div>
 
 								<TileGroup
 									category={CategoryId.First}
