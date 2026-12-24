@@ -43,7 +43,7 @@
 		"@astrojs/ts-content-mapper": "0.2.1",
 		"@unplugin-pwa/core": "0.0.13",
 		"cf": "1.4.0",
-		"knip": "6.57.0",
+		"knip": "6.58.0",
 		"oxfmt": "0.84.0",
 		"oxlint": "1.99.0",
 		"oxlint-tsgolint": "7.0.2009",
