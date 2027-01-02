@@ -191,8 +191,8 @@ importers:
         specifier: 7.1.13
         version: 7.1.13(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(astro@7.5.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       '@fontsource/fira-mono':
-        specifier: 6.0.1
-        version: 6.0.1
+        specifier: 6.0.2
+        version: 6.0.2
       '@radix-ui/themes':
         specifier: 3.3.0
         version: 3.3.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -576,8 +576,8 @@ packages:
   '@floating-ui/utils@0.2.1':
     resolution: {integrity: sha512-9TANp6GPoMtYzQdt54kfAyMmz1+osLlXdg2ENroU7zzrtflTLrrC/lgrIfaSe+Wu0b89GKccT7vxXA0MoAIO+Q==}
 
-  '@fontsource/fira-mono@6.0.1':
-    resolution: {integrity: sha512-41S+0CEYwJcGwj9Pz9NGTwczfUCLV4Y6n9SN+V2ViWLARBXJe77zEicATRE2XO5kT7nO07smPALc8ZoVgfiXQA==}
+  '@fontsource/fira-mono@6.0.2':
+    resolution: {integrity: sha512-gtay6MrtCKIOqt94kMvLH0+H8BOWs5Jhzq/UrFOWM0oXWM52Gs0WgB6cBIVfZM+NoJe0jXAgLBNEPqFci6jvkg==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -4188,7 +4188,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.1': {}
 
-  '@fontsource/fira-mono@6.0.1': {}
+  '@fontsource/fira-mono@6.0.2': {}
 
   '@img/colour@1.1.0': {}
 
